@@ -29,3 +29,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 :focus-visible,#worksheet[tabindex]:focus,:is(input,select,button,a,summary,[tabindex]):focus-visible{outline:3px solid #0b5683;outline-offset:3px}
 a.button:focus-visible{outline-offset:4px}
 @media(max-width:720px){.tool-list li{grid-template-columns:1fr;padding:18px;gap:12px}.tool-link{display:block;margin:18px 0 0}.calc[data-model]{padding:16px}}
+
+.table-scroll{max-width:100%;min-width:0}
+.table-scroll:focus-visible{outline:3px solid #0b5683;outline-offset:2px}
+@media(max-width:720px){.article,.wrap,.card,.calc{min-width:0;overflow-wrap:anywhere}.table-scroll{overflow-x:auto}.table-scroll th,.table-scroll td{overflow-wrap:normal;word-break:normal}}
