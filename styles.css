@@ -3,3 +3,5 @@
 .table-scroll caption{text-align:left;font-weight:700;color:var(--ink);padding:4px 0 12px}a[aria-current="page"]{color:var(--accent);text-decoration:underline}
 
 .contact-form{display:grid;gap:12px;margin:22px 0 34px}.contact-form label{font-weight:700;color:var(--ink)}.contact-form input,.contact-form select,.contact-form textarea{width:100%;padding:12px;border:1px solid #829890;border-radius:7px;background:#fff;color:var(--ink);font:inherit}.contact-form button{font:inherit;cursor:pointer;justify-self:start;border:0}.contact-form textarea{resize:vertical;min-height:150px}
+
+#worksheet select{width:100%;font:inherit;padding:11px;margin-top:6px;border:1px solid #829890;border-radius:6px;background:white;color:var(--ink)}#worksheet label{min-width:0}#worksheet input:disabled{opacity:.55}#worksheet .result{font-size:1.05rem;font-variant-numeric:tabular-nums}#worksheet input:invalid{border-color:#92351d}.table-scroll td{font-variant-numeric:tabular-nums}
